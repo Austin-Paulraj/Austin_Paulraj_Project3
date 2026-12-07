@@ -1,0 +1,31 @@
+{
+  "license": "unconfirmed",
+  "suppliedBy": "user",
+  "note": "License is unconfirmed. These files are tileable color maps or NormalDX maps supplied by the user. No publisher license is claimed.",
+  "maps": [
+    {
+      "filename": "Bricks107A_2K-PNG_Color.png",
+      "kind": "tileable color"
+    },
+    {
+      "filename": "Marble021_2K-PNG_Color.png",
+      "kind": "tileable color"
+    },
+    {
+      "filename": "Planks037A_2K-PNG_Color.png",
+      "kind": "tileable color"
+    },
+    {
+      "filename": "Bricks107A_2K-PNG_NormalDX.png",
+      "kind": "NormalDX"
+    },
+    {
+      "filename": "Marble021_2K-PNG_NormalDX.png",
+      "kind": "NormalDX"
+    },
+    {
+      "filename": "Planks037A_2K-PNG_NormalDX.png",
+      "kind": "NormalDX"
+    }
+  ]
+}
